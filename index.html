@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+       
+    }
+</style>
+<body>
+    <h1 > Guess the Number</h1>
+
+    <script>
+        alert('Welcome to \"Guess the Number Game 👋\" \n\nLets see how smart you are!!😎')
+       
+        let num = Math.round(Math.random() * 100)
+      
+        for(let chance = 10; chance >= 1 ; chance--) {
+        let guess = Number(prompt(`Guess the number between 1 and 100\n Remember you have only ${chance} chances`))
+        
+                if( guess === num) {
+                    alert(`Congrats! you guessed the right number🎊\n after just availing ${11 - chance} chances 😊`)
+                    break;
+                }
+                else if (guess > num){
+                    alert("Your guessed number is larger than actual..")//\n Guess again ")
+                    
+                }
+                else if(guess < num) {
+                    alert("Your guessed number is smaller than actual.. ")
+                }
+                else {
+                    alert("Your guess is not a number..")
+                    
+                }
+        }
+        
+        let  again = confirm('Do you want to play again(yes/no)\n click \'ok\' if yes otherwise \'cancel\' if no ')
+            if(again){
+                window.location.reload();
+            }
+            else{
+                alert('Hope you had fun🧮 \n \t🍃')
+            }
+        
+    </script>
+</body>
+</html>
